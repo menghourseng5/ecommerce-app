@@ -1,0 +1,10 @@
+export { default as HomePage } from "./Home";
+export { default as ProductsPage } from "./Products";
+export { default as ProductDetails } from "./ProductDetails";
+export { default as CartPage } from "./Cart";
+export { default as CheckoutPage } from "./Checkout";
+export { default as WishlistPage } from "./Wishlist";
+export { default as LoginPage } from "./Login";
+export { default as RegisterPage } from "./Register";
+export { default as ProfilePage } from "./Profile";
+export { default as NotFoundPage } from "./NotFound";

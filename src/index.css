@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+* {
+  @apply transition-colors duration-300;
+}
+
+body {
+  @apply bg-white dark:bg-slate-800 text-black dark:text-white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-slate-700;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 dark:bg-slate-500 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-600 dark:bg-slate-400;
+}
